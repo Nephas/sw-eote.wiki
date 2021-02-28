@@ -5,6 +5,13 @@
 </details>
 
 <details>
+  <summary>Factions</summary>
+
+  * [Crew-der-Hunchback](https://github.com/Nephas/sw-eote/wiki/Faction:-Crew-der-Hunchback)
+  * [Imperialer Sektor Arkanis](https://github.com/Nephas/sw-eote/wiki/Faction:-Imperialer-Sektor-Arkanis)
+</details>
+
+<details>
   <summary>Locations</summary>
 
   * [Sadoon's Palast](https://github.com/Nephas/sw-eote/wiki/Location:-Sadoon's-Palast)
