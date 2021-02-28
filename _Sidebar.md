@@ -9,6 +9,7 @@
 
   * [Crew-der-Hunchback](https://github.com/Nephas/sw-eote/wiki/Faction:-Crew-der-Hunchback)
   * [Imperialer Sektor Arkanis](https://github.com/Nephas/sw-eote/wiki/Faction:-Imperialer-Sektor-Arkanis)
+  * [Sadoon's Reich](https://github.com/Nephas/sw-eote/wiki/Faction:-Sadoon's-Reich)
 </details>
 
 <details>
